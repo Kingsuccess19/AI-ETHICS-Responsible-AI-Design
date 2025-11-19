@@ -1,0 +1,7 @@
+{
+  "name": "AI ETHICS: Responsible AI Design",
+  "description": "An interactive platform for learning and applying AI ethics principles. Features include a bias audit simulator, case study analysis, and an AI-powered ethical dilemma solver.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
